@@ -1,7 +1,1 @@
 node_modules/
- __pycache___/
-*.pyc 
-*.db
-.env
-debug_state.json 
-.pytest_cache/
